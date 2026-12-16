@@ -234,25 +234,6 @@ Performed exploratory analysis to understand the dataset, tweet characteristics,
 - Tweet length alone is insufficient to distinguish disaster-related content.
 - Disaster tweets show a higher proportion of negative sentiment than non-disaster tweets.
 
-### 📷 EDA Screenshots
-
-Add your actual notebook charts to the `screenshots/eda/` folder.
-
-| Analysis | Screenshot |
-|---|---|
-| Target Distribution | `screenshots/eda/target_distribution.png` |
-| Missing Values | `screenshots/eda/missing_values.png` |
-| Keyword Analysis | `screenshots/eda/keyword_analysis.png` |
-| Word Count Distribution | `screenshots/eda/word_count.png` |
-| Character Count Distribution | `screenshots/eda/character_count.png` |
-| Sentiment Analysis | `screenshots/eda/sentiment_analysis.png` |
-
-Example:
-
-```markdown
-![Target Distribution](screenshots/eda/target_distribution.png)
-```
-
 ## ✍️ 3. Text Preprocessing
 
 Text preprocessing was performed to transform raw tweets into a cleaner format suitable for NLP models.
