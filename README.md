@@ -20,7 +20,7 @@
 ## 🎥 Streamlit Dashboard – Video Demonstration
 
 <p align="center">
-  <a href="YOUR_VIDEO_LINK">
+  <a href="https://github.com/user-attachments/assets/a0a85fb7-1836-4ac8-a4f9-cd7f04aae619">
     <img src="screenshots/dashboard/video_thumbnail.png" alt="Watch Disaster Tweet Intelligence Dashboard Demo" width="850">
   </a>
 </p>
